@@ -1,3 +1,3 @@
-# Aether v1.0.13 SHA-256 Checksums
-ac979f30d7583c94d06789bdfd2833a869d88e01ab52929c8aba1f879570b380  Aether.exe
-e34924e56c5a7e634a66df397fe3225e15e0205a10ed3d0e3d60dd9de7c670f1  Aether-Windows.zip
+# Aether v1.0.14 SHA-256 Checksums
+3728648fc88f707c9cfd3ad4bf2b766bdbaff72a4daad6c5c443136cb9d297de  Aether.exe
+3bed17513df3162496dd2a092bcaf50f5a33ecad4d8f80ec675e55b4d855c92c  Aether-Windows.zip
